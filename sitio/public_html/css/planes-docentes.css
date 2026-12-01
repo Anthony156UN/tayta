@@ -1,0 +1,52 @@
+.planes-intro h1,.plan-pago h1{margin:.25rem 0;font:600 clamp(2rem,5vw,3rem)/1.12 Georgia,serif;color:#472632}
+.planes-intro p,.plan-oferta>p,.plan-pago p{line-height:1.55}
+.planes-opciones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.5rem 0 2.25rem}
+.plan-oferta,.plan-pago{border:1px solid #dac5cc;border-radius:20px;background:#fffdfb;padding:clamp(1.15rem,3vw,2rem)}
+.plan-oferta{display:flex;flex-direction:column;margin:0}
+.plan-oferta.plan-anual{background:#f9eef1;border-color:#bc8496}
+.plan-cabecera{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+.plan-cabecera h2{font:600 1.5rem/1.2 Georgia,serif;margin:0}
+.plan-cabecera span,.plan-estado{font-size:.82rem;font-weight:650;color:#772841}
+.plan-cabecera span{border-radius:1rem;background:#f0dce2;padding:.2rem .65rem}
+.plan-oferta .plan-precio{font:600 2.75rem/1.15 Georgia,serif;margin:1.1rem 0 .3rem;color:#472632}
+.plan-precio small{font:normal .98rem system-ui;color:#71575f}
+.plan-oferta form{background:none;border:0;padding:1rem 0 0;margin:auto 0 0}
+.plan-oferta button,.plan-boton{background:#782b45;border:1px solid #782b45;border-radius:12px;text-align:center;color:white;text-decoration:none;padding:.75rem 1rem;font:600 1rem/1.4 system-ui}
+.plan-oferta button:hover,.plan-boton:hover{background:#592034}
+.plan-boton{display:inline-block}
+.plan-boton:focus-visible,.plan-oferta button:focus-visible{outline:3px solid #42303c;outline-offset:3px}
+.plan-total{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #dac5cc;padding-bottom:1rem}
+.plan-total strong{font:600 2rem Georgia;color:#63253b}
+.plan-medios{margin:0}
+.plan-medios div+div{margin-top:1rem}
+.plan-medios dt{font-weight:700}
+.plan-medios dd{margin:0;color:#604c53}
+.plan-medios dd strong{font-size:1.5rem;letter-spacing:.035em;color:#432a33}
+@media(max-width:620px){.planes-opciones{grid-template-columns:1fr}.plan-boton{width:100%}}
+body{background:#fbf7f3;color:#38262b}
+header{background:#fffdfb;color:#66263d;border-bottom:1px solid #e7d6dc}
+header nav a{text-decoration:none;font-weight:600}
+main{max-width:980px}
+.planes-intro{overflow:hidden;border-radius:24px;background:#f5e9e2;display:grid;grid-template-columns:1.55fr 1fr;align-items:stretch}
+.planes-intro>div{align-self:center;padding:clamp(1.5rem,4vw,3rem)}
+.planes-intro img{width:100%;height:100%;object-fit:cover;min-height:170px;max-height:250px}
+.planes-intro p{margin-bottom:0;color:#674955}
+.plan-oferta{padding:clamp(1.4rem,3.5vw,2.3rem);border-radius:22px;box-shadow:0 8px 25px #5025380a}
+.plan-oferta.plan-anual{background:#502338;color:#fff9f5;border-color:#502338}
+.plan-anual .plan-precio,.plan-anual .plan-precio small{color:inherit}
+.plan-anual button{background:#ffe7e5;color:#512337;border-color:#ffe7e5}
+.plan-anual button:hover{background:white}
+.plan-cabecera span{color:#5e213c}
+.plan-nota,.plan-plazo{font-size:.92rem;color:#6a515b}
+.plan-volver{display:block;width:fit-content;margin-bottom:1.5rem;font-weight:650;text-underline-offset:.24em}
+.plan-aviso,.perfil-docente{background:#fffdfb;padding:1rem 1.25rem;border:1px solid #e5d3d9;border-radius:18px}
+.plan-aviso a{font-weight:650}
+.perfil-docente{margin:1.5rem 0;padding:clamp(1.2rem,4vw,2.5rem);box-shadow:0 10px 34px #5520380b}
+.perfil-docente h2{font-size:clamp(1.6rem,4vw,2.1rem);margin:0;color:#59293b}
+.perfil-docente form{margin:.7rem 0 0;padding:0;border:none;background:transparent;gap:1.15rem}
+.perfil-docente label{font-size:.94rem;color:#593b47;font-weight:600}
+.perfil-docente textarea{min-height:6rem}
+.perfil-docente input,.perfil-docente textarea{border-color:#dcc9d1;background:#fffcfb;border-radius:.75rem;padding:.85rem;color:#35262b}
+.perfil-docente input::file-selector-button{background:#f5e7ea;color:#632941;border:0;border-radius:.5rem;padding:.55rem .8rem;margin-right:.7rem}
+.perfil-docente button{background:#722b45;padding:.85rem 1.4rem;border:0;border-radius:.75rem;justify-self:start;font-weight:650}
+@media(max-width:620px){.planes-intro{grid-template-columns:1fr}.planes-intro img{display:none}.perfil-docente button{width:100%}.planes-intro>div{padding:1.5rem}}
