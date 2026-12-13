@@ -1,0 +1,19 @@
+# PHP / Composer
+/vendor/
+/.phpunit.cache/
+.phpunit.result.cache
+
+# Configuración privada y credenciales
+.env
+.env.*
+!.env.example
+/tayta-config.php
+/auth.json
+*.pem
+*.key
+
+# Respaldos y registros locales
+/backups/
+*.sql.gz
+*.bundle
+*.log
